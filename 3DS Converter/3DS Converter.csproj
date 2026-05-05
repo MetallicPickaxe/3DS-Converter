@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <RootNamespace>Tds2Cia</RootNamespace>
+    <AssemblyName>3ds2cia</AssemblyName>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <PublishAot>true</PublishAot>
+    <!-- Source layout: real .cs files live in source/. tests/, scripts/, and
+         the outer-root Resource/ scratch directory must not be picked up by
+         the default item glob. -->
+    <DefaultItemExcludes>$(DefaultItemExcludes);tests/**;scripts/**;../Resource/**</DefaultItemExcludes>
+  </PropertyGroup>
+
+  <!-- The xunit test project consumes internals (the convention used
+       throughout this codebase keeps types `internal`). -->
+  <ItemGroup>
+    <InternalsVisibleTo Include="Tds2Cia.Tests" />
+  </ItemGroup>
+
+</Project>

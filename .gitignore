@@ -1,0 +1,18 @@
+# Build artifacts
+**/bin/
+**/obj/
+*.user
+*.suo
+.vs/
+
+# Native AOT publish output (regenerable; contains the runnable exe but not source)
+publish/
+
+# Reference / private resources (keep this folder local-only).
+#   - 3DS/                : .3ds dumps
+#   - CIA-Output/         : converted output
+#   - CIA-Reference/      : known-good reference CIAs for byte-diff
+#   - Key/                : console key dumps (boot9.bin, seeddb.bin, etc.)
+#   - Project_CTR-master/ : upstream C/C++ source we ported the formats from
+#   - *.zip               : downloaded archives
+Resource/

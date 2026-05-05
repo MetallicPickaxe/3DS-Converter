@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="3DS Converter/3DS Converter.csproj" />
+  <Project Path="3DS Converter/tests/Tds2Cia.Tests.csproj" />
+</Solution>
