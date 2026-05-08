@@ -16,3 +16,4 @@ publish/
 #   - Project_CTR-master/ : upstream C/C++ source we ported the formats from
 #   - *.zip               : downloaded archives
 Resource/
+/.claude
